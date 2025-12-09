@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms and Conditions - Practico Test</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, rgba(61, 109, 111, 0.05) 0%, rgba(0, 70, 173, 0.05) 100%);
+      min-height: 100vh;
+      padding: 20px;
+      color: #333;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 70, 173, 0.1);
+      overflow: hidden;
+    }
+
+    .header {
+      background: linear-gradient(135deg, rgb(61, 109, 111) 0%, rgb(0, 70, 173) 100%);
+      color: white;
+      padding: 40px 30px;
+      position: relative;
+    }
+
+    .back-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: rgba(255, 255, 255, 0.15);
+      color: white;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      backdrop-filter: blur(10px);
+    }
+
+    .back-button:hover {
+      background: white;
+      color: rgb(0, 70, 173);
+      transform: translateX(-3px);
+    }
+
+    .header h1 {
+      font-size: 2.2em;
+      margin-bottom: 8px;
+      margin-top: 30px;
+    }
+
+    .header p {
+      font-size: 1em;
+      opacity: 0.95;
+    }
+
+    .content {
+      padding: 50px;
+      line-height: 1.8;
+    }
+
+    .last-updated {
+      background: rgba(0, 70, 173, 0.05);
+      padding: 15px 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      color: rgb(0, 70, 173);
+      font-weight: 600;
+      border-left: 4px solid rgb(0, 70, 173);
+    }
+
+    .section {
+      margin-bottom: 35px;
+    }
+
+    .section h2 {
+      color: rgb(0, 70, 173);
+      font-size: 1.6em;
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid rgba(0, 70, 173, 0.1);
+    }
+
+    .section h3 {
+      color: rgb(61, 109, 111);
+      font-size: 1.2em;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    .section p {
+      margin-bottom: 12px;
+      text-align: justify;
+    }
+
+    .section ul,
+    .section ol {
+      margin-left: 30px;
+      margin-bottom: 15px;
+    }
+
+    .section li {
+      margin-bottom: 10px;
+    }
+
+    .important-notice {
+      background: rgba(255, 59, 48, 0.05);
+      border: 2px solid rgba(255, 59, 48, 0.2);
+      border-radius: 8px;
+      padding: 20px;
+      margin: 25px 0;
+    }
+
+    .important-notice h3 {
+      color: #d32f2f;
+      margin-top: 0;
+    }
+
+    .highlight {
+      background: rgba(0, 70, 173, 0.08);
+      padding: 20px;
+      border-radius: 8px;
+      margin: 20px 0;
+      border-left: 4px solid rgb(0, 70, 173);
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, rgba(61, 109, 111, 0.1) 0%, rgba(0, 70, 173, 0.1) 100%);
+      padding: 25px;
+      border-radius: 8px;
+      margin-top: 30px;
+    }
+
+    .contact-box h3 {
+      color: rgb(0, 70, 173);
+      margin-bottom: 15px;
+    }
+
+    strong {
+      color: rgb(0, 70, 173);
+    }
+
+    @media (max-width: 768px) {
+      .back-button {
+        position: relative;
+        top: 0;
+        left: 0;
+        margin-bottom: 20px;
+      }
+
+      .header {
+        padding: 30px 20px;
+      }
+
+      .header h1 {
+        font-size: 1.6em;
+        margin-top: 0;
+      }
+
+      .content {
+        padding: 30px 20px;
+      }
+
+      .section h2 {
+        font-size: 1.3em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <a href="https://zafergunal.github.io/practico_test/" class="back-button">
+        ← Back
+      </a>
+      <h1>Terms and Conditions of Use</h1>
+      <p>Please read these terms carefully before using our service</p>
+    </div>
+
+    <div class="content">
+      <div class="last-updated">
+        Last Updated: 01/11/2025
+      </div>
+
+      <div class="section">
+        <h2>1. Introduction and Acceptance of Terms</h2>
+        <p>Welcome to Practico Test (the "Website" or "Service"). This Website is owned and operated by XPO8 Limited
+          ("Company", "we", "us", or "our"), a company incorporated in the Hong Kong Special Administrative Region
+          ("Hong Kong").</p>
+        <p>By accessing, browsing, registering for, or using the Website and its test simulation services, you ("User",
+          "you", or "your") acknowledge that you have read, understood, and agree to be bound by these Terms and
+          Conditions ("Terms").</p>
+        <div class="highlight">
+          <strong>IF YOU DO NOT AGREE TO THESE TERMS, YOU MUST IMMEDIATELY DISCONTINUE YOUR USE OF THE WEBSITE.</strong>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>2. Important Disclaimer: No University Affiliation</h2>
+        <div class="important-notice">
+          <h3>PLEASE READ CAREFULLY:</h3>
+          <p>Practico Test is an independent educational tool designed to assist students in preparing for university
+            entrance examinations.</p>
+          <p><strong>WE ARE NOT AFFILIATED WITH ANY UNIVERSITY.</strong></p>
+          <p>The Website, XPO8 Limited, and the study materials provided herein are NOT affiliated, associated,
+            authorized, endorsed by, or in any way officially connected with any university or educational institution,
+            or any of its subsidiaries or affiliates.</p>
+          <p>The practice tests and questions on this Website are simulations created by XPO8 Limited for practice
+            purposes and are not actual past exam papers unless explicitly stated otherwise under fair use for
+            educational commentary.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>3. Eligibility and Capacity</h2>
+        <p>By using the Service, you represent and warrant that:</p>
+        <ul>
+          <li><strong>Age:</strong> You are at least 18 years of age, or if you are under 18, you are using the Service
+            with the valid consent and supervision of a parent or legal guardian who agrees to be bound by these Terms.
+          </li>
+          <li><strong>Capacity:</strong> You have the full power and authority to enter into this agreement and to
+            perform your obligations hereunder.</li>
+          <li><strong>Compliance:</strong> Your use of the Service does not violate any applicable law or regulation in
+            your jurisdiction of residence.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>4. User Accounts and Registration</h2>
+
+        <h3>4.1 Account Creation</h3>
+        <p>To access the question bank and practice tests, you must register for an account. You agree to provide
+          accurate, current, and complete information during the registration process and to update such information to
+          keep it accurate, current, and complete.</p>
+
+        <h3>4.2 Account Security</h3>
+        <p>You are responsible for safeguarding your password. You agree not to disclose your password to any third
+          party and to take sole responsibility for any activities or actions under your account, whether or not you
+          have authorized such activities. You must immediately notify us of any unauthorized use of your account.</p>
+
+        <h3>4.3 No Account Sharing</h3>
+        <p>Sharing of accounts is strictly prohibited. Each account is a single-user license. If our systems detect
+          concurrent logins from different IP addresses or suspicious activity indicating account sharing, we reserve
+          the right to immediately suspend or terminate your account without a refund.</p>
+      </div>
+
+      <div class="section">
+        <h2>5. Intellectual Property Rights</h2>
+
+        <h3>5.1 Ownership</h3>
+        <p>All content included on the Website, including but not limited to the question bank, practice tests, text,
+          graphics, logos, code, software, and audio, is the exclusive property of XPO8 Limited or its content suppliers
+          and is protected by Hong Kong and international copyright, trademark, and other intellectual property laws.
+        </p>
+
+        <h3>5.2 Limited License</h3>
+        <p>Subject to your compliance with these Terms, we grant you a limited, non-exclusive, non-transferable,
+          non-sublicensable license to access and use the Service for your personal, non-commercial educational use
+          only.</p>
+
+        <h3>5.3 Restrictions</h3>
+        <p>You specifically agree NOT to:</p>
+        <ul>
+          <li>Copy, reproduce, distribute, transmit, display, perform, publish, or create derivative works from any part
+            of the question bank or practice tests.</li>
+          <li>"Scrape" or download data from the Website using automated means (bots, spiders, scrapers).</li>
+          <li>Reverse engineer, decompile, or disassemble any aspect of the Website.</li>
+          <li>Share screenshots or content of the practice questions on public forums, social media, or with other
+            individuals.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>6. Payment, Subscriptions, and Refunds</h2>
+
+        <h3>6.1 Pricing</h3>
+        <p>Prices for subscription plans (e.g., Weekly, Monthly, "Exam Pass") are displayed on the Website. We reserve
+          the right to modify prices at any time.</p>
+
+        <h3>6.2 Automatic Renewal</h3>
+        <p>If you subscribe to a recurring plan, your subscription will automatically renew at the end of each billing
+          cycle unless you cancel it at least 24 hours before the renewal date. You authorize us to charge your payment
+          method for the renewal term.</p>
+
+        <h3>6.3 Refund Policy</h3>
+        <div class="highlight">
+          <p><strong>ALL SALES ARE FINAL.</strong></p>
+          <p>Due to the digital nature of the content, which is immediately accessible upon purchase, we generally do
+            not offer refunds or credits, except where required by the applicable laws of Hong Kong.</p>
+          <ul>
+            <li><strong>No Refunds for Non-Usage:</strong> You will not be refunded for failure to use the Service
+              during your subscription period.</li>
+            <li><strong>Technical Issues:</strong> If you experience technical issues preventing access, you must
+              contact support immediately. Refunds for technical failure are at our sole discretion.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>7. User Conduct and Prohibited Use</h2>
+        <p>You agree not to use the Website to:</p>
+        <ul>
+          <li>Violate any local, state, national, or international law.</li>
+          <li>Interfere with or disrupt the servers or networks connected to the Website.</li>
+          <li>Attempt to gain unauthorized access to other user accounts or computer systems.</li>
+          <li>Harass, abuse, or harm another person.</li>
+          <li>Upload or transmit viruses or any other malicious code.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>8. Disclaimers of Warranties</h2>
+        <div class="highlight">
+          <p><strong>THE SERVICE IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS.</strong></p>
+          <p>TO THE FULLEST EXTENT PERMITTED BY LAW, XPO8 LIMITED EXPRESSLY DISCLAIMS ALL WARRANTIES OF ANY KIND,
+            WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:</p>
+          <ul>
+            <li><strong>Educational Outcomes:</strong> We make no warranty that the Service will meet your requirements
+              or that using the Service will result in passing any entrance exam or achieving any specific score.</li>
+            <li><strong>Accuracy:</strong> While we strive for accuracy, we do not warrant that the questions, answers,
+              or explanations are free from errors.</li>
+            <li><strong>Availability:</strong> We do not warrant that the Service will be uninterrupted, timely, secure,
+              or error-free.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>9. Limitation of Liability</h2>
+        <p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW (INCLUDING THE CONTROL OF EXEMPTION CLAUSES ORDINANCE, CAP.
+          71 OF THE LAWS OF HONG KONG):</p>
+        <p>XPO8 LIMITED SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES,
+          OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE,
+          GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM:</p>
+        <ul>
+          <li>YOUR USE OR INABILITY TO USE THE SERVICE;</li>
+          <li>YOUR FAILURE TO PASS ANY EXAM;</li>
+          <li>UNAUTHORIZED ACCESS TO OR ALTERATION OF YOUR TRANSMISSIONS OR DATA.</li>
+        </ul>
+        <p><strong>TOTAL LIABILITY:</strong> IN NO EVENT SHALL THE AGGREGATE LIABILITY OF XPO8 LIMITED EXCEED THE AMOUNT
+          YOU PAID TO US, IF ANY, IN THE PAST SIX (6) MONTHS FOR THE SERVICE GIVING RISE TO THE CLAIM.</p>
+      </div>
+
+      <div class="section">
+        <h2>10. Indemnification</h2>
+        <p>You agree to defend, indemnify, and hold harmless XPO8 Limited, its officers, directors, employees, and
+          agents, from and against any and all claims, damages, obligations, losses, liabilities, costs or debt, and
+          expenses (including but not limited to attorney's fees) arising from:</p>
+        <ul>
+          <li>Your use of and access to the Service;</li>
+          <li>Your violation of any term of these Terms;</li>
+          <li>Your violation of any third-party right, including without limitation any copyright, property, or privacy
+            right.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>11. Personal Data and Privacy</h2>
+        <p>We collect and process your personal data in accordance with our Privacy Policy and the Personal Data
+          (Privacy) Ordinance (Cap. 486 of the Laws of Hong Kong). By using the Service, you consent to such processing
+          and you warrant that all data provided by you is accurate.</p>
+      </div>
+
+      <div class="section">
+        <h2>12. Termination</h2>
+        <p>We may terminate or suspend your account and bar access to the Service immediately, without prior notice or
+          liability, under our sole discretion, for any reason whatsoever and without limitation, including but not
+          limited to a breach of the Terms.</p>
+        <p>Upon termination, your right to use the Service will immediately cease. If you wish to terminate your
+          account, you may simply discontinue using the Service.</p>
+      </div>
+
+      <div class="section">
+        <h2>13. Governing Law and Dispute Resolution</h2>
+
+        <h3>13.1 Governing Law</h3>
+        <p>These Terms shall be governed and construed in accordance with the laws of the Hong Kong Special
+          Administrative Region, without regard to its conflict of law provisions.</p>
+
+        <h3>13.2 Dispute Resolution</h3>
+        <p>Any dispute, controversy, difference, or claim arising out of or relating to this contract, including the
+          existence, validity, interpretation, performance, breach, or termination thereof, shall be referred to and
+          finally resolved by the courts of Hong Kong.</p>
+      </div>
+
+      <div class="section">
+        <h2>14. Changes to Terms</h2>
+        <p>We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is
+          material, we will try to provide at least 30 days' notice prior to any new terms taking effect. What
+          constitutes a material change will be determined at our sole discretion.</p>
+        <p>By continuing to access or use our Service after those revisions become effective, you agree to be bound by
+          the revised terms.</p>
+      </div>
+
+      <div class="section">
+        <h2>15. Contact Us</h2>
+        <div class="contact-box">
+          <h3>XPO8 Limited</h3>
+          <p><strong>Address:</strong><br>
+            UNIT 1603, 16TH FLOOR, THE L. PLAZA<br>
+            367 - 375 QUEEN'S ROAD CENTRAL<br>
+            SHEUNG WAN HK, Hong Kong, 999077</p>
+          <p><strong>Email:</strong> Enquiry@xpo8.com</p>
+          <p>If you have any questions about these Terms, please contact us at the above address.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
